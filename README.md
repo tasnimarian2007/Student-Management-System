@@ -1,2 +1,2 @@
 # Student-Management-System
-my first coding!
+A modular CLI application for managing student records with JSON persistence.
